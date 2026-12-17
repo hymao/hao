@@ -367,7 +367,7 @@
 <http://purl.obolibrary.org/obo/HAO_0000059>	"The tergum that is located on abdominal segment 6."	
 <http://purl.obolibrary.org/obo/AISM_0000083>	"The somatic muscle that is attached to the head capsule and the labium."@en	
 <http://purl.obolibrary.org/obo/HAO_0001060>	"The area that is more heavily sclerotised than surrounding areas, traverse the mesopostnotum, unites laterally with the dorsal mesopostnotal flange, continuous laterally with the laterophragma and ventrally (posteriorly) with the mesophragma."	
-<http://purl.obolibrary.org/obo/HAO_0000087>	"."	
+<http://purl.obolibrary.org/obo/HAO_0000087>	"."	"FBbt:00003004"
 <http://purl.obolibrary.org/obo/HAO_0001286>	"The first abdominal tergal spiracle muscle that extends between the dorsal and ventral spiracular apodemes."	
 <http://purl.obolibrary.org/obo/AISM_0004040>	"The arthropod foramen that is part of the foramen occipitale and is located above the tentorial bridge."@en	
 <http://purl.obolibrary.org/obo/HAO_0001022>	"The foramen that is located on the head in which the radicle is positioned."	
@@ -403,7 +403,7 @@
 <http://purl.obolibrary.org/obo/HAO_0001062>	"The area that is located on the metapleuron anteroventrally of the metapleural sulcus."	
 <http://purl.obolibrary.org/obo/HAO_0001697>	"The muscle that inserts on the propleuron."	
 <http://purl.obolibrary.org/obo/HAO_0001049>		
-<http://purl.obolibrary.org/obo/HAO_0000062>	"Anatomical space that is part of a cell."	
+<http://purl.obolibrary.org/obo/HAO_0000062>	"Anatomical space that is part of a cell."	"CARO:0000062"
 <http://purl.obolibrary.org/obo/HAO_0001888>	"The area that is part of the metapectal-propodeal complex and is located ventral of the metapleural carina and dorsal of the transmetapectal carina."	
 <http://purl.obolibrary.org/obo/HAO_0001485>		
 <http://purl.obolibrary.org/obo/HAO_0000434>	"The conjunctiva that connects two segments."	
@@ -424,7 +424,7 @@
 <http://purl.obolibrary.org/obo/HAO_0001931>	"The area that is located ventrally of the metapectus and limited dorsally by any line."	
 <http://purl.obolibrary.org/obo/HAO_0002064>	"The apodeme that arises distoventrally from the aedeagus and is not continuous with the ventromedian conjunctiva of the gonostyle/volsella complex."	
 <http://purl.obolibrary.org/obo/HAO_0001800>	"The carina that delimits the spiracular furrow medially."	
-<http://purl.obolibrary.org/obo/HAO_0000459>	"."	
+<http://purl.obolibrary.org/obo/HAO_0000459>	"."	"FBbt:00001727"
 <http://purl.obolibrary.org/obo/HAO_0002503>	"The ridge that is median and is at the posterior region of the mesoscutellum."	
 <http://purl.obolibrary.org/obo/HAO_0000774>	"The sulcus that arises from the ventrolateral pit of the pronotum and reaches the posterolateral carina of the pronotum ventral to the anterior thoracic spiracle."	
 <http://purl.obolibrary.org/obo/AISM_0000443>	"The protibial carina that is located in the postero-ventral region of the protibia."@en	
@@ -440,7 +440,7 @@
 <http://purl.obolibrary.org/obo/HAO_0002204>	"The anatomical cluster of the glossa that is composed of connected annular hairs."	
 <http://purl.obolibrary.org/obo/AISM_0000391>	"The articulation between the protibia and the protarsus."@en	
 <http://purl.obolibrary.org/obo/AISM_0004251>	"The insect wing vein in the jugal field, posterior to the jugal fold or to the anal veins."@en	
-<http://purl.obolibrary.org/obo/HAO_0000666>	"One of the facets of the compound eye."	
+<http://purl.obolibrary.org/obo/HAO_0000666>	"One of the facets of the compound eye."	"FBbt:00004510"
 <http://purl.obolibrary.org/obo/AISM_0004280>	"The thoracic foramen that is at the posterior margin of the cuticle of the mesothorax."@en	
 <http://purl.obolibrary.org/obo/AISM_0000346>	"The conjunctiva that is part of the antenna, is encircled by the flagellomere 4 and encircles the flagellomere 5."@en	
 <http://purl.obolibrary.org/obo/HAO_0002166>	"The flange that extends anteriorly on the first valvifer and overlaps with the posterior margin of the anterior area of the second valvifer."	
@@ -934,7 +934,7 @@
 <http://purl.obolibrary.org/obo/AISM_0004309>	"The medial cuticular protrusion of the distitarsus."@en	
 <http://purl.obolibrary.org/obo/HAO_0000742>	"The process that is located anterolaterally on the mesoscutellar-axillar complex between the site of origin of the fore wing and the site of origin of the hind wing."	
 <http://purl.obolibrary.org/obo/HAO_0000387>	"The apodeme that is located proximally on the ventral part of the gonostipes."	
-<http://purl.obolibrary.org/obo/HAO_0000065>	"Acellular anatomical structure that consists of a thin sheet of fibrous proteins that underlie and support the cells of an epithelium. It separates the cells of an epithelium from any underlying tissue."	
+<http://purl.obolibrary.org/obo/HAO_0000065>	"Acellular anatomical structure that consists of a thin sheet of fibrous proteins that underlie and support the cells of an epithelium. It separates the cells of an epithelium from any underlying tissue."	"CARO:0000065"
 <http://purl.obolibrary.org/obo/HAO_0000227>	"The short conjunctiva that is located on a wing vein at the anterior wing margin."	
 <http://purl.obolibrary.org/obo/HAO_0001459>	"The laterotergite that is located on abdominal tergum 10."	
 <http://purl.obolibrary.org/obo/HAO_0000939>	"The sclerite that is located in the proximal part of the hypopharygeal wall delimited distally by the functional mouth and proximally by the proximal boundary of the cibarium. The tentorio-hypopharyngeal muscle inserts on the proximal margin of the sitophore."	
@@ -1116,7 +1116,7 @@
 <http://purl.obolibrary.org/obo/HAO_0000096>	"The sclerite that is ring-like and is not attached to muscles."	
 <http://purl.obolibrary.org/obo/HAO_0001256>	"The sclerite that is located on the proximomedial margin of the mesotrochanter and corresponds to the site of insertion of the mesocoxo-mesotrochanteral muscles."	
 <http://purl.obolibrary.org/obo/AISM_0000001>	"Resilin is an elastomeric protein found in many insects and other arthropods. It provides soft rubber-elasticity to mechanically active organs and tissue.\nhttps://en.wikipedia.org/wiki/Resilin"@en	
-<http://purl.obolibrary.org/obo/HAO_0000030>	"Multi-cellular organism that does not produce gametes."	
+<http://purl.obolibrary.org/obo/HAO_0000030>	"Multi-cellular organism that does not produce gametes."	"CARO:0000030"
 <http://purl.obolibrary.org/obo/HAO_0001442>	"The articulation that is composed of the anterior trochanteral articular process of the metacoxa and the anterior coxal fossa of the metatrochanter."	
 <http://purl.obolibrary.org/obo/HAO_0002558>	"The flattened conjunctival invagination at the posterior margin of the Waterston's evaporatorium that folds over the posterior region of the evaporatorium."	
 <http://purl.obolibrary.org/obo/AISM_0000449>	"The anatomical line parallel to the left-right body axis that is adjacent to the medial margins of the eyes."@en	
@@ -1264,7 +1264,7 @@
 <http://purl.obolibrary.org/obo/HAO_0001586>	"The anatomical structure that is linear."	
 <http://purl.obolibrary.org/obo/HAO_0001717>	"The carina that is transverse and is located on the metascutellum."	
 <http://purl.obolibrary.org/obo/AISM_0004194>	"The cuticle of the appendage of the fore leg that is attached to the protarsus by the protarso-prodistitarsal conjunctiva."@en	
-<http://purl.obolibrary.org/obo/UBERON_0000165>	"The proximal portion of the digestive tract, containing the oral cavity and bounded by the oral opening. In vertebrates, this extends to the pharynx and includes gums, lips, tongue and parts of the palate. Typically also includes the teeth, except where these occur elsewhere (e.g. pharyngeal jaws) or protrude from the mouth (tusks)."	"SCTID:21082005 CALOHA:TS-1315 galen:Mouth BTO:0001090 ZFA:0000547 Wikipedia:Mouth MESH:D009055 MAT:0000038 FMA:49184 MA:0002474 EFO:0000825 BTO:0004698 http://purl.obolibrary.org/obo/uberon/images/lamprey_sucker_rosava_3238889218.jpg TAO:0000547 EHDAA:542 AAO:0010355 VHOG:0000280 ZFA:0000590 EHDAA2:0001326 MIAA:0000038 TGMA:0000131 TAO:0000590 GAID:75 EMAPA:16262 VHOG:0000812 TADS:0000040 MA:0000341 XAO:0003029"
+<http://purl.obolibrary.org/obo/UBERON_0000165>	"The proximal portion of the digestive tract, containing the oral cavity and bounded by the oral opening. In vertebrates, this extends to the pharynx and includes gums, lips, tongue and parts of the palate. Typically also includes the teeth, except where these occur elsewhere (e.g. pharyngeal jaws) or protrude from the mouth (tusks)."	"SCTID:21082005 CALOHA:TS-1315 galen:Mouth BTO:0001090 ZFA:0000547 MESH:D009055 MAT:0000038 FMA:49184 Wikipedia:Mouth MA:0002474 EFO:0000825 BTO:0004698 http://purl.obolibrary.org/obo/uberon/images/lamprey_sucker_rosava_3238889218.jpg TAO:0000547 EHDAA:542 AAO:0010355 VHOG:0000280 ZFA:0000590 EHDAA2:0001326 MIAA:0000038 TGMA:0000131 TAO:0000590 GAID:75 EMAPA:16262 VHOG:0000812 TADS:0000040 MA:0000341 XAO:0003029"
 <http://purl.obolibrary.org/obo/HAO_0001919>	"The carina that arises submedially from the anterior margin of the metapectal-propodeal complex, is longitudinal and extends towards the propodeal foramen."	
 <http://purl.obolibrary.org/obo/HAO_0001013>	"The body segment that is located in the thorax."	
 <http://purl.obolibrary.org/obo/HAO_0001641>	"The metacoxal muscle that arises laterally from the metanotum, anterior to the site of origin of the posterior metanoto-metacoxal muscle."	
@@ -1561,7 +1561,7 @@
 <http://purl.obolibrary.org/obo/AISM_0000334>	"The cuticle of the flagellomere that is distal to the flagellomere 1 and is encircled by the flagellomere 1-flagellomere 2 conjunctiva."@en	
 <http://purl.obolibrary.org/obo/HAO_0001518>	"The fore wing third axillary muscle that arises anterodorsally from the mesopleuron."	
 <http://purl.obolibrary.org/obo/HAO_0001254>		
-<http://purl.obolibrary.org/obo/HAO_0000933>	"A sense organ embedded in the integument and consisting of one or a cluster of sensory neurons and associated sensory structures, support cells and glial cells forming a single organized unit with a largely bona fide boundary."	
+<http://purl.obolibrary.org/obo/HAO_0000933>	"A sense organ embedded in the integument and consisting of one or a cluster of sensory neurons and associated sensory structures, support cells and glial cells forming a single organized unit with a largely bona fide boundary."	"FBbt:00007152"
 <http://purl.obolibrary.org/obo/HAO_0001098>	"Mushroom-shaped sensory structure on the flagellum, particularly theclava; sometimes called the sensilla ampullacea."	
 <http://purl.obolibrary.org/obo/HAO_0001608>	"The acrosternite that is located on abdominal sternum 4."	
 <http://purl.obolibrary.org/obo/HAO_0001366>	"The femoro-tibial joint that is composed of the mesofemur and the mesotibia."	
@@ -2307,7 +2307,7 @@
 <http://purl.obolibrary.org/obo/HAO_0001977>	"The margin that delimits the wing anteriorly."	
 <http://purl.obolibrary.org/obo/HAO_0000508>	"The condyle that is located ventrally (posteriorly) on the proximolateral edge of the mandible and inserts into the pleurostomal fossa."	
 <http://purl.obolibrary.org/obo/HAO_0001675>	"The abdominal muscle that inserts on the second abdominal sternum."	
-<http://purl.obolibrary.org/obo/UBERON_0000955>	"The brain is the center of the nervous system in all vertebrate, and most invertebrate, animals. Some primitive animals such as jellyfish and starfish have a decentralized nervous system without a brain, while sponges lack any nervous system at all. In vertebrates, the brain is located in the head, protected by the skull and close to the primary sensory apparatus of vision, hearing, balance, taste, and smell[WP]."	"ZFA:0000008 GAID:571 BIRNLEX:796 MBA:8 EHDAA:2641 BAMS:Br EHDAA:6485 XAO:0000010 galen:Brain MIAA:0000098 neuronames:21 EMAPA:16894 FMA:50801 ABA:Brain UMLS:C1269537 BILA:0000135 EHDAA2:0000183 EFO:0000302 MAT:0000098 DHBA:10155 UMLS:C0006104 BAMS:Brain TAO:0000008 AAO:0010478 HBA:4005 EV:0100164 NCIT:C12439 MA:0000168 MESH:D001921 SCTID:258335003 Wikipedia:Brain BTO:0000142 PBA:3999 VHOG:0000157 MBA:997 CALOHA:TS-0095"
+<http://purl.obolibrary.org/obo/UBERON_0000955>	"The brain is the center of the nervous system in all vertebrate, and most invertebrate, animals. Some primitive animals such as jellyfish and starfish have a decentralized nervous system without a brain, while sponges lack any nervous system at all. In vertebrates, the brain is located in the head, protected by the skull and close to the primary sensory apparatus of vision, hearing, balance, taste, and smell[WP]."	"ZFA:0000008 GAID:571 BIRNLEX:796 MBA:8 EHDAA:2641 BAMS:Br EHDAA:6485 XAO:0000010 galen:Brain MIAA:0000098 EMAPA:16894 neuronames:21 FMA:50801 ABA:Brain UMLS:C1269537 BILA:0000135 EHDAA2:0000183 EFO:0000302 MAT:0000098 DHBA:10155 UMLS:C0006104 BAMS:Brain TAO:0000008 AAO:0010478 HBA:4005 EV:0100164 NCIT:C12439 MA:0000168 MESH:D001921 SCTID:258335003 Wikipedia:Brain BTO:0000142 PBA:3999 VHOG:0000157 MBA:997 CALOHA:TS-0095"
 <http://purl.obolibrary.org/obo/HAO_0001488>	"The sclerite that encircles ventrolaterally the proximal part of the arolium."	
 <http://purl.obolibrary.org/obo/HAO_0001901>	"The flagellomere that is located immediately distal to the tenth flagellomere."	
 <http://purl.obolibrary.org/obo/HAO_0002148>	"The sclerite on the intercardinal area that is not paired."	
@@ -2417,7 +2417,7 @@
 <http://purl.obolibrary.org/obo/HAO_0001285>	"The apodeme that corresponds to the site of origin of anterior thoracic spiracle occlusor muscle."	
 <http://purl.obolibrary.org/obo/HAO_0000962>	"The sclerite that is located on the dorsal margin of the pterothoracic pectus posterior to the pleural wing articulation."	
 <http://purl.obolibrary.org/obo/HAO_0001822>	"The line that delimits dorsally the scrobal depression."	
-<http://purl.obolibrary.org/obo/HAO_0000077>	"Cell which has as its part a cytoskeleton that allows for tight cell to cell contact and which has apical-basal cell polarity."	
+<http://purl.obolibrary.org/obo/HAO_0000077>	"Cell which has as its part a cytoskeleton that allows for tight cell to cell contact and which has apical-basal cell polarity."	"CARO:0000077"
 <http://purl.obolibrary.org/obo/HAO_0002498>	"The sclerite that is proximal to the second valvifer and receives the site of origin of the posterior second valvifer-second valvula muscle."	
 <http://purl.obolibrary.org/obo/HAO_0001314>	"The dicondylic joint that is composed of the procoxa, the protrochanter and the articular membrane of the procoxo-protrochanteral joint."	
 <http://purl.obolibrary.org/obo/HAO_0002082>	"The carina that is on the cardo."	
@@ -2808,7 +2808,7 @@
 <http://purl.obolibrary.org/obo/AISM_0004090>	"Is the abdominal tergite of the preabdomen that is attached to the posterior margin of the abdominal tergite III by the abdominal tergite III-abdominal tergite IV conjunctiva."@en	
 <http://purl.obolibrary.org/obo/HAO_0001328>	"The metatrochanteral muscle that arises posteriorly from the coxa and inserts on the articular membrane of the metacoxo-metatrochanteral joint laterally of the posterior metacoxo-metatrochanteral articulation."	
 <http://purl.obolibrary.org/obo/AISM_0000396>	"The labial palpomere that is adjacent to the distal margin of the labial palpomere II."@en	
-<http://purl.obolibrary.org/obo/HAO_0000286>	"."	
+<http://purl.obolibrary.org/obo/HAO_0000286>	"."	"FBbt:00000034"
 <http://purl.obolibrary.org/obo/AISM_0004269>	"The region of the cuticle that is distal and medial on the cuticle of the insect mandible."@en	
 <http://purl.obolibrary.org/obo/HAO_0001294>	"The condyle that is located on the posterior trochanteral articular process of the mesocoxa and inserts into the posterior coxal fossa of the mesotrochanter."	
 <http://purl.obolibrary.org/obo/HAO_0000384>	"The male genitalia muscle that arises from the basiura and inserts on the endophallus."	
@@ -3124,7 +3124,7 @@
 <http://purl.obolibrary.org/obo/HAO_0001736>	"The laterocervical muscle that arises from the prophragma."	
 <http://purl.obolibrary.org/obo/HAO_0002094>	"The rim that extends along the anterior (dorsal) margin of the medial stipital wall."	
 <http://purl.obolibrary.org/obo/HAO_0000469>	"The carina that extends from the dorsal axillar area to the mesoscutellum."	
-<http://purl.obolibrary.org/obo/HAO_0000461>	"The larval tagma that is located anterior to the thorax."	
+<http://purl.obolibrary.org/obo/HAO_0000461>	"The larval tagma that is located anterior to the thorax."	"FBbt:00001730"
 <http://purl.obolibrary.org/obo/HAO_0001525>		
 <http://purl.obolibrary.org/obo/HAO_0001668>	"The muscle that originates from the abdominal sternum 7 and inserts on the first valvula."	
 <http://purl.obolibrary.org/obo/HAO_0001024>	"The region that is less melanized than the surrounding area and is translucent."	
@@ -3373,7 +3373,7 @@
 <http://purl.obolibrary.org/obo/HAO_0000033>	"The abdominal segment that is located between abdominal segment 7 and abdominal segment 9."	
 <http://purl.obolibrary.org/obo/HAO_0001124>	"The femur that is located on the fore leg."	
 <http://purl.obolibrary.org/obo/UBERON_0000018>	"A light sensing organ composed of ommatidia."	"Wikipedia:Compound_eye TGMA:0000024 HAO:0000217 BTO:0001921"
-<http://purl.obolibrary.org/obo/HAO_0001547>	"A hard shell external to the vitelline membrane of the egg."	
+<http://purl.obolibrary.org/obo/HAO_0001547>	"A hard shell external to the vitelline membrane of the egg."	"FBbt:00000038"
 <http://purl.obolibrary.org/obo/HAO_0000613>	"The pleural ridge that corresponds to the metapleural sulcus."	
 <http://purl.obolibrary.org/obo/AISM_0004185>	"The conjunctiva that encircles the metatarsus by joining the distal margin of the metatibia and the proximal margin of the metatarsus."@en	
 <http://purl.obolibrary.org/obo/AISM_0004157>	"The anatomical line of weakness of the cuticle that allows molting and coincides with a suture."@en	

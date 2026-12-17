@@ -18,7 +18,7 @@ Prefix(figure:=<http://api.hymao.org/api/figure/>)
 Prefix(ubprop:=<http://purl.obolibrary.org/obo/ubprop#>)
 Prefix(dcterms:=<http://purl.org/dc/terms/>)
 Prefix(subsets:=<http://purl.obolibrary.org/obo/ro/subsets#>)
-Prefix(oboInOwl:=<ttp://www.geneontology.org/formats/oboInOwl#>)
+Prefix(oboInOwl:=<http://www.geneontology.org/formats/oboInOwl#>)
 Prefix(ncbitaxon:=<http://purl.obolibrary.org/obo/ncbitaxon#>)
 
 
