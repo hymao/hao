@@ -1,7 +1,7 @@
 id: hao
 title: Hymenoptera Anatomy Ontology 
-github_org: DavideDalPos
-repo: hao2
+github_org: hymao
+repo: hao
 import_group:
   products:
     - id: aism

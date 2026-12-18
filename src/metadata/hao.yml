@@ -4,8 +4,8 @@ idspace: HAO
 base_url: /obo/hao
 
 products:
-- hao.owl: https://raw.githubusercontent.com/DavideDalPos/hao/main/hao.owl
-- hao.obo: https://raw.githubusercontent.com/DavideDalPos/hao/main/hao.obo
+- hao.owl: https://raw.githubusercontent.com/hymao/hao/main/hao.owl
+- hao.obo: https://raw.githubusercontent.com/hymao/hao/main/hao.obo
 
 term_browser: ontobee
 example_terms:
@@ -14,15 +14,15 @@ example_terms:
 entries:
 
 - prefix: /releases/
-  replacement: https://raw.githubusercontent.com/DavideDalPos/hao/v
+  replacement: https://raw.githubusercontent.com/hymao/hao/v
 
 - prefix: /tracker/
-  replacement: https://github.com/DavideDalPos/hao/issues
+  replacement: https://github.com/hymao/hao/issues
 
 - prefix: /about/
   replacement: http://www.ontobee.org/ontology/HAO?iri=http://purl.obolibrary.org/obo/
 
 ## generic fall-through, serve direct from github by default
 - prefix: /
-  replacement: https://raw.githubusercontent.com/DavideDalPos/hao/main/
+  replacement: https://raw.githubusercontent.com/hymao/hao/main/
 

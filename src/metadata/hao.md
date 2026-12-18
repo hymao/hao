@@ -3,10 +3,10 @@ layout: ontology_detail
 id: hao
 title: Hymenoptera Anatomy Ontology
 jobs:
-  - id: https://travis-ci.org/DavideDalPos/hao
+  - id: https://travis-ci.org/hymao/hao
     type: travis-ci
 build:
-  checkout: git clone https://github.com/DavideDalPos/hao.git
+  checkout: git clone https://github.com/hymao/hao.git
   system: git
   path: "."
 contact:
@@ -15,7 +15,7 @@ contact:
   github: 
 description: Hymenoptera Anatomy Ontology is an ontology...
 domain: stuff
-homepage: https://github.com/DavideDalPos/hao
+homepage: https://github.com/hymao/hao
 products:
   - id: hao.owl
     name: "Hymenoptera Anatomy Ontology main release in OWL format"
@@ -31,7 +31,7 @@ products:
     name: "Hymenoptera Anatomy Ontology additional release in OBOJSon format"
 dependencies:
 - id: aism
-tracker: https://github.com/DavideDalPos/hao/issues
+tracker: https://github.com/hymao/hao/issues
 license:
   url: http://creativecommons.org/licenses/by/3.0/
   label: CC-BY
